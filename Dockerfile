@@ -1,5 +1,5 @@
 # Runnable base
-FROM ubuntu:jammy
+FROM ubuntu:noble
 
 # Basic config
 RUN apt-get -q -y update \
